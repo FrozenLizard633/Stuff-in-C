@@ -2,9 +2,9 @@
 
 int main(void)
 {
-    filou; /*Should display Miaou*/
-    echo7; /*Should display MAOW*/
-    guppy; /*Should display Louez soit saint Guppy!*/
-    zenit; /*Should display Zenit*/
+    FILOU(); /*Should display Miaou*/
+    ECHO7(); /*Should display MAOW*/
+    GUPPY(); /*Should display Louez soit le saint Guppy!*/
+    ZENIT(); /*Should display Zenit*/
     return 0;
     }

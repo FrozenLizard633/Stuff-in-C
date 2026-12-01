@@ -3,11 +3,10 @@
 
 #include <stdio.h>
 
-#define filou printf("Miaou\n")
-#define echo7 printf("MAOW\n")
-#define guppy printf("Louez soit le saint Guppy!\n")
-#define zenit printf("Zenit\n")
-
+static inline void FILOU(void) {puts("Miaou");}
+static inline void ECHO7(void) {puts("MAOW");}
+static inline void GUPPY(void) {puts("Louez soit le saint Guppy!");}
+static inline void ZENIT(void) {puts("Zenit");}
 #endif
 
 /* Simplement un "test" pour voir comment fonctionne un header en C */
