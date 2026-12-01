@@ -1,13 +1,14 @@
 #ifndef FILOU_H
 #define FILOU_H
 
-#include <stdio.h>
+/* Simplement un "test" pour voir comment fonctionne un header en C
+pour voir comment fonctionne les headers. */
 
-static inline void FILOU(void) {puts("Miaou");}
-static inline void ECHO7(void) {puts("MAOW");}
-static inline void GUPPY(void) {puts("Louez soit le saint Guppy!");}
-static inline void ZENIT(void) {puts("Zenit");}
-#endif
+#include <stdio.h> 
 
-/* Simplement un "test" pour voir comment fonctionne un header en C */
-/* Simply a "test" to see how a header works in C */
+static inline void filou(void) {puts("Miaou");}
+static inline void echo7(void) {puts("MAOW");}
+static inline void guppy(void) {puts("Louez soit le saint Guppy!");}
+static inline void zenit(void) {puts("Zenit");}
+
+#endif /*FILOU_H*/

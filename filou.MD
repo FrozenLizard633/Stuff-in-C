@@ -1,9 +1,9 @@
 # Simple description de mon header filou et de ses effets :
 J'ai fait un simple header en C où les fonction portant le nom de chat font un *printf* avec une phrase ou une référence (que je trouve) rigolote. Pour l'instant j'ai quatres noms de chat dedans mais y'a des chances que j'en rajoutte par la suite :
-1. FILOU
-2. ECHO7
-3. GUPPY
-4. ZENIT
+1. filou
+2. echo7
+3. guppy
+4. zenit
 
 Voici le header :
 ```C
@@ -12,10 +12,10 @@ Voici le header :
 
 #include <stdio.h>
 
-static inline void FILOU(void) {puts("Miaou");}
-static inline void ECHO7(void) {puts("MAOW");}
-static inline void GUPPY(void) {puts("Louez soit le saint Guppy!");}
-static inline void ZENIT(void) {puts("Zenit");}
+static inline void filou(void) {puts("Miaou");}
+static inline void echo7(void) {puts("MAOW");}
+static inline void guppy(void) {puts("Louez soit le saint Guppy!");}
+static inline void zenit(void) {puts("Zenit");}
 
 #endif
 ```
@@ -25,10 +25,10 @@ Voilà donc c'est simplement un test à la con pour voir comment peux fonctionne
 
 int main(void)
     {
-        FILOU;/*Should display Miaou*/
-        ECHO7;/*Should display MAOW*/
-        GUPPY;/*Shoudl display Louez soit le saint Guppy!*/
-        ZENIT;/*Should display Zenit*/
+        filou;/*Should display Miaou*/
+        echo7;/*Should display MAOW*/
+        guppy;/*Shoudl display Louez soit le saint Guppy!*/
+        zenit;/*Should display Zenit*/
 
         return 0;
     }
